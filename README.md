@@ -109,7 +109,7 @@ manoj@github ~ % cat writing.log | tail -5
 manoj@github ~ % echo $CONTACT
 ```
 
-💼 [LinkedIn](https://linkedin.com/in/manoj-kumar-49251b15) &nbsp;·&nbsp; 🌐 [manojkumar.eu](https://manojkumar.eu)
+💼 [LinkedIn](https://linkedin.com/in/manoj-kumar-49251b15) &nbsp;·&nbsp; 🌐 [manojkumar.eu](https://manojkumar.eu) &nbsp;·&nbsp; 📧 [Email me](mailto:hello@manojkumar.eu)
 
 ![Profile views](https://komarev.com/ghpvc/?username=manojisnow&color=00ff41&style=flat-square&label=profile+views)
 
